@@ -105,7 +105,7 @@ export function HomePage() {
       </section>
       <section className="section founder-feature" aria-labelledby="meet-founder">
         <div className="container founder-grid">
-          <img className="founder-photo" src="/mark-founder.png" alt="Mark, founder of Surplus Recovery Partners" loading="lazy" />
+          <img className="founder-photo" src="/mark_photo.png" alt="Mark, founder of Surplus Recovery Partners" loading="lazy" />
           <div>
             <div className="eyebrow">A REAL PERSON BEHIND THE WORK</div>
             <h2 id="meet-founder">Hi, I’m Mark.</h2>
